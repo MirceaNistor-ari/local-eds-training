@@ -1,0 +1,8 @@
+{
+  "mappings": [
+    "/content/test-site-mircea/:/"
+  ],
+  "includes": [
+    "/content/test-site-mircea/"
+  ]
+}
